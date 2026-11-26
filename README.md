@@ -56,15 +56,14 @@ ROS/C++ perception and state-estimation project progressing from **planar camera
 ➡️ [View repository](https://github.com/Isaa101/drone-perception-state-estimation)
 
 ---
+
 ### Multi-World Reinforcement Learning
 
-Autonomous robot navigation across interconnected environments using
-Q-Learning and Q(λ), comparing exploration strategies, eligibility
-traces, diagonal movements and dynamic goals.
+Autonomous robot navigation across interconnected grid worlds using Q-Learning and Q(λ), comparing exploration strategies, eligibility traces, diagonal movements and dynamic goals.
 
-**Tech stack:** Python · NumPy · Matplotlib · Reinforcement Learning
+`Python` · `NumPy` · `Matplotlib` · `Reinforcement Learning` · `Q-Learning` · `Q(λ)` · `Autonomous Navigation`
 
-[View repository](https://github.com/Isaa101/multiworld-reinforcement-learning)
+➡️ [View repository](https://github.com/Isaa101/multiworld-reinforcement-learning)
 
 ---
 
